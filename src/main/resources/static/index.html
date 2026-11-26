@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Application Failure Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Application Failure Analyzer</h1>
+    <p>Find out where your job search is actually failing.</p>
+  </header>
+
+  <main>
+    <!-- 1. Analysis -->
+    <section class="card">
+      <h2>Analysis</h2>
+      <p id="summary">Loading...</p>
+      <div id="funnel"></div>
+      <div id="insight"></div>
+    </section>
+
+    <!-- 2. Add form -->
+    <section class="card">
+      <h2>Add Application</h2>
+      <div class="form-row">
+        <input id="companyName" placeholder="Company *">
+        <input id="jobTitle" placeholder="Job title *">
+        <input id="appliedDate" type="date">
+        <select id="stageReached"></select>
+        <select id="outcome"></select>
+        <input id="notes" placeholder="Notes (optional)">
+        <button id="addBtn">Add</button>
+      </div>
+      <p id="formError" class="error"></p>
+    </section>
+
+    <!-- 3. Table -->
+    <section class="card">
+      <h2>All Applications <span id="count"></span></h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Company</th>
+              <th>Job title</th>
+              <th>Applied</th>
+              <th>Stage reached</th>
+              <th>Outcome</th>
+              <th>Notes</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
